@@ -29,7 +29,7 @@ export interface Produto {
  * - foto é a URL direta da foto principal do anúncio na Shopee.
  * - link é o link de afiliado real de cada produto.
  */
-export const produtos: readonly Produto[] = [
+export const produtos: readonly Produto[] = [   {     nome: "Saída de praia plus size preta",     categoria: "Plus Size",     preco: 34.89,     precoAntigo: 49.90,     avaliacao: 4.8,     vendidos: 984,     foto: "https://down-br.img.susercontent.com/file/br-11134207-820lx-mq4t6kqi1t6q96",     link: "https://s.shopee.com.br/4qIMz0M1ig",   },   {     nome: "Conjunto plus size duna",     categoria: "Plus Size",     preco: 59.99,     precoAntigo: 89.99,     avaliacao: 4.8,     vendidos: 473,     foto: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m7y81efiz30114",     link: "https://s.shopee.com.br/4fywmhMf3f",   },   {     nome: "Vestido ciganinha plus size duna",     categoria: "Plus Size",     preco: 55.25,     precoAntigo: 64.99,     avaliacao: 4.9,     vendidos: 793,     foto: "https://down-br.img.susercontent.com/file/br-11134207-820lp-mm834ag2uqkmb9",     link: "https://s.shopee.com.br/3BA8zwSN6O",   },   {     nome: "Regata plus size canelada",     categoria: "Plus Size",     preco: 32.90,     precoAntigo: 59.90,     avaliacao: 4.8,     vendidos: 263,     foto: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-ly2buncb3hkv19",     link: "https://s.shopee.com.br/30qindT0RN",   },   {     nome: "Calça pantalona duna plus size",     categoria: "Plus Size",     preco: 39.89,     avaliacao: 4.8,     vendidos: 238,     foto: "https://down-br.img.susercontent.com/file/br-11134201-820lx-mqxxkaanzuh0f9",     link: "https://s.shopee.com.br/2qXIbKTdmM",   },
   {
     nome: "Bolsa clutch festa brilho",
     categoria: "Acessórios",
